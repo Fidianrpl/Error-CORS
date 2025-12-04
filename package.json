@@ -10,6 +10,9 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "flask": "^0.2.10",
+    "flask-cors": "^0.0.1",
+    "pymysql": "^1.0.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0"
   },
